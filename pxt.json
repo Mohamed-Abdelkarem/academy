@@ -8,7 +8,9 @@
     "files": [
         "s06-prototype.md",
         "s06.md",
-        "s06b.md"
+        "s06b.md",
+        "arcade-move.md",
+        "arcade-move-bug.md"
     ],
     "preferredEditor": "blocksprj"
 }
