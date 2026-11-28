@@ -10,7 +10,9 @@
         "s06.md",
         "s06b.md",
         "arcade-move.md",
-        "arcade-move-bug.md"
+        "arcade-move-bug.md",
+        "arcade-move2.md",
+        "arcade-move-bug2.md"
     ],
     "preferredEditor": "blocksprj"
 }
