@@ -12,7 +12,9 @@
         "arcade-move.md",
         "arcade-move-bug.md",
         "arcade-move2.md",
-        "arcade-move-bug2.md"
+        "arcade-move-bug2.md",
+        "arcade-move3.md",
+        "arcade-move-bug3.md"
     ],
     "preferredEditor": "blocksprj"
 }
