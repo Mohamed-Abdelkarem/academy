@@ -64,3 +64,10 @@ MakeCode behaviour to know (traced in its code, Nov 28):
 - Every open of a tutorial link creates a **new project** (the tutorial is copied in). In class each kid opens the link once, then continues from **My Projects**. Edits to a tutorial never reach projects already created.
 - Re-opening the **same** link in the same browser can fail ("Please check your internet connection…" / "Tutorial … not found"): MakeCode's local cache of the repo's latest commit is stale, so it looks for the file in an old snapshot. First open on a browser works. So the lesson page tells kids: first time → button, after that → My Projects.
 - The project's name in My Projects comes from `name` in `pxt.json`.
+
+Learned building S7 (Nov 30):
+- In hint code (` ```blocks `), declare every new variable with `let` (`let strawberry = sprites.create(...)`). Without `let`, the next block that uses it (e.g. `strawberry.setPosition(randint(...))`) is drawn as grey JavaScript text.
+- The tutorial's toolbox only shows the sections its hints and template use. To be sure a section shows (e.g. Math for `pick random`), add a ` ```ghost ` block at the end with that code.
+- A brand-new file name can still fail for a few minutes after a push ("check the tutorial is valid"): MakeCode's server caches the repo's latest commit. Wait ~10 minutes; "Reset" in MakeCode settings does not help.
+- `sprites.onOverlap` fires again every frame while the two sprites still touch — so after scoring, the food must move (or be destroyed).
+- Text drawn inside the game (`say`, game over message) is English only: the Arcade font has no Arabic.
