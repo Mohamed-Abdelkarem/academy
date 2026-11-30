@@ -62,5 +62,6 @@
 .sec-logic { --sec: #45aaf2; }
 .sec-variables { --sec: #ee5253; }
 .sec-music { --sec: #e8c021; }
+.sec-math { --sec: #a55eea; }
 .tips { margin: 0; padding-inline-start: 22px; display: flex; flex-direction: column; gap: 4px; }
 .btn-danger { background: var(--red); color: #fff; }
