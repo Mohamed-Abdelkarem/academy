@@ -6,10 +6,10 @@ const TUT = (file) => `https://arcade.makecode.com/?lang=en#tutorial:https://git
 
 export const LINKS = {
   home: 'https://arcade.makecode.com/?lang=en',
-  moveTut: TUT('arcade-move3'),
-  moveBug: TUT('arcade-move-bug3'),
-  scoreTut: TUT('arcade-score3'),
-  scoreBug: TUT('arcade-score-bug3'),
+  moveTut: TUT('arcade-move4'),
+  moveBug: TUT('arcade-move-bug4'),
+  scoreTut: TUT('arcade-score4'),
+  scoreBug: TUT('arcade-score-bug4'),
 };
 
 export const STRINGS = {
