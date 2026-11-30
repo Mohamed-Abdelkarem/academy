@@ -22,7 +22,9 @@
         "arcade-score3.md",
         "arcade-score-bug3.md",
         "arcade-move4.md",
-        "arcade-move-bug4.md"
+        "arcade-move-bug4.md",
+        "arcade-score4.md",
+        "arcade-score-bug4.md"
     ],
     "preferredEditor": "blocksprj"
 }
