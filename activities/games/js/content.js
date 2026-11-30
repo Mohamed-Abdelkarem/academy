@@ -10,8 +10,8 @@ export const LINKS = {
   moveBug: TUT('arcade-move-bug4'),
   scoreTut: TUT('arcade-score4'),
   scoreBug: TUT('arcade-score-bug4'),
-  sharkTut: TUT('arcade-shark2'),
-  sharkBug: TUT('arcade-shark-bug2'),
+  sharkTut: TUT('arcade-shark3'),
+  sharkBug: TUT('arcade-shark-bug3'),
 };
 
 export const STRINGS = {
