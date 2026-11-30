@@ -8,8 +8,8 @@ export const LINKS = {
   home: 'https://arcade.makecode.com/?lang=en',
   moveTut: TUT('arcade-move3'),
   moveBug: TUT('arcade-move-bug3'),
-  scoreTut: TUT('arcade-score2'),
-  scoreBug: TUT('arcade-score-bug2'),
+  scoreTut: TUT('arcade-score3'),
+  scoreBug: TUT('arcade-score-bug3'),
 };
 
 export const STRINGS = {
