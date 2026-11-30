@@ -70,4 +70,4 @@ Learned building S7 (Nov 30):
 - The tutorial's toolbox only shows the sections its hints and template use. To be sure a section shows (e.g. Math for `pick random`), add a ` ```ghost ` block at the end with that code.
 - A brand-new file name can still fail for a few minutes after a push ("check the tutorial is valid"): MakeCode's server caches the repo's latest commit. Wait ~10 minutes; "Reset" in MakeCode settings does not help.
 - `sprites.onOverlap` fires again every frame while the two sprites still touch — so after scoring, the food must move (or be destroyed).
-- Text drawn inside the game (`say`, game over message) is English only: the Arcade font has no Arabic.
+- Text drawn inside the game (`say`, game over message): we ask for English. Arabic most likely has no glyphs in the Arcade font — not tested yet.

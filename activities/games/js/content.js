@@ -108,7 +108,7 @@ export const GAMES = [
         { kind: 'bug', t: '③ 🐞 فين الغلطة؟', p: 'سُلحفى بياكل فراولة ورا فراولة… والنقط واقفة! ومش بيكسب أبدًا. افتح لعبته ولاقي الغلطة وصلّحها.', det: true, link: ['scoreBug', '🐞 افتح لعبة الغلطة ↗'],
           hint: 'بص على البلوك اللي جوّه [[on sprite overlaps]]: هو بيزوّد النقط… ولا بيعمل حاجة تانية؟ وبعد ما تخلّص ارجع للعبتك من [[My Projects]].' },
         { kind: 'star', t: '🎨 حاجة محدش عملها', p: 'خلّي لعبتك مختلفة عن كل اللي حواليك. اختار فكرة (أو اعمل فكرتك):',
-          tips: ['🗣️ سُلحفى يتكلم لما ياكل: من <<sprites:Sprites>> يعني <<sprites:الشخصيات>> بلوك [[mySprite say]] جوّه [[on sprite overlaps]]. اكتب بالإنجليزي، زي {{YUM!}} — الكمبيوتر مش بيعرف يكتب عربي في اللعبة.', '🏆 رسالة الفوز بتاعتك: من <<game:Game>> يعني <<game:اللعبة>> بلوك [[use message for WIN]] تحت آخر بلوك في [[on start]] (بالإنجليزي).', '📏 سُلحفى يكبر كل ما ياكل: من <<sprites:Sprites>> بلوك [[change mySprite scale by]] جوّه [[on sprite overlaps]]، وخلّي الرقم 0.2.'],
+          tips: ['🗣️ سُلحفى يتكلم لما ياكل: من <<sprites:Sprites>> يعني <<sprites:الشخصيات>> بلوك [[mySprite say]] جوّه [[on sprite overlaps]]. اكتب بالإنجليزي، زي {{YUM!}}.', '🏆 رسالة الفوز بتاعتك: من <<game:Game>> يعني <<game:اللعبة>> بلوك [[use message for WIN]] تحت آخر بلوك في [[on start]] (بالإنجليزي).', '📏 سُلحفى يكبر كل ما ياكل: من <<sprites:Sprites>> بلوك [[change mySprite scale by]] جوّه [[on sprite overlaps]]، وخلّي الرقم 0.2.'],
           hint: 'مش لازم كلهم: فكرة واحدة محدش جنبك عملها تكفي.' },
       ],
       home: [
