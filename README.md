@@ -67,7 +67,7 @@ MakeCode behaviour to know (traced in its code, Nov 28):
 
 Learned building S7 (Nov 30):
 - In hint code (` ```blocks `), declare every new variable with `let` (`let strawberry = sprites.create(...)`). Without `let`, the next block that uses it (e.g. `strawberry.setPosition(randint(...))`) is drawn as grey JavaScript text.
-- The tutorial's toolbox only shows the sections its hints and template use. To be sure a section shows (e.g. Math for `pick random`), add a ` ```ghost ` block at the end with that code.
+- **The tutorial's toolbox only shows the blocks its hints, template and ghost use — and that stays true while the kid does challenges in the same project.** So EVERY block a challenge, idea, home task or bug fix asks for goes in a ` ```ghost ` block at the end (S7 v3 missed `start countdown`, `say`, `change scale`, `use message for WIN`, and the bug game had no `change score`, so the kid could not fix it). Check each one in the real toolbox before publishing.
 - A brand-new file name can still fail for a few minutes after a push ("check the tutorial is valid"): MakeCode's server caches the repo's latest commit. Wait ~10 minutes; "Reset" in MakeCode settings does not help.
 - `sprites.onOverlap` fires again every frame while the two sprites still touch — so after scoring, the food must move (or be destroyed).
 - Text drawn inside the game (`say`, game over message): we ask for English. Arabic most likely has no glyphs in the Arcade font — not tested yet.
