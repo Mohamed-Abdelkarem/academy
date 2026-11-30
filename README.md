@@ -71,3 +71,9 @@ Learned building S7 (Nov 30):
 - A brand-new file name can still fail for a few minutes after a push ("check the tutorial is valid"): MakeCode's server caches the repo's latest commit. Wait ~10 minutes; "Reset" in MakeCode settings does not help.
 - `sprites.onOverlap` fires again every frame while the two sprites still touch — so after scoring, the food must move (or be destroyed).
 - Text drawn inside the game (`say`, game over message): we ask for English. Arabic most likely has no glyphs in the Arcade font — not tested yet.
+
+### S8 lessons (sharks)
+- **No jellyfish in the Gallery.** Checked `sprites.builtin` in pxt-arcade: sea images are `shark0` (32×16, faces left), `angelFish`, `clownFish`, `hermitCrabWalk`. S8 uses `sprites.builtin.shark0`.
+- **Arabic text around `<`, `>` or negative numbers flips them.** Wrap the English bit in LRI…PDI (`⁦…⁩`) and show the whole expression (`0 > 0`, `vx = -50`). `**<**` on its own does not render at all.
+- **Toolbox block names differ from ours:** `set mySprite2 to sprite`, `set myEnemy follow mySprite`, `destroy all sprites of kind Player`, `change life by -1`. The workshop page uses these exact names, then says what to change.
+- **Lives at 0 end the game by themselves** (GAME OVER), no block needed.
