@@ -24,7 +24,9 @@
         "arcade-move4.md",
         "arcade-move-bug4.md",
         "arcade-score4.md",
-        "arcade-score-bug4.md"
+        "arcade-score-bug4.md",
+        "arcade-shark.md",
+        "arcade-shark-bug.md"
     ],
     "preferredEditor": "blocksprj"
 }
