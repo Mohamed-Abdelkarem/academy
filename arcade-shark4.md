@@ -974,6 +974,7 @@ sprites.destroy(mySprite)
 mySprite.setVelocity(50, 50)
 mySprite.setPosition(0, 0)
 mySprite.setFlag(SpriteFlag.AutoDestroy, true)
+mySprite.scale = 1
 info.startCountdown(30)
 info.onCountdownEnd(function () {
     game.gameOver(true)

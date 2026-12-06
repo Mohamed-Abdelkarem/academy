@@ -104,7 +104,24 @@ function render() {
     });
     actions.append(b);
     card.append(actions);
-    if (c.hint) {
+    if (c.hints) {
+      // graded hints: each click shows the next one (idea first, never the answer)
+      const hb = el('button', 'btn', esc(T.hint));
+      hb.type = 'button';
+      const box = el('div', 'hint');
+      box.hidden = true;
+      let shown = 0;
+      hb.addEventListener('click', () => {
+        if (shown >= c.hints.length) return;
+        box.append(el('p', '', `💡${shown + 1} ` + rich(c.hints[shown])));
+        shown += 1;
+        box.hidden = false;
+        hb.textContent = shown < c.hints.length ? T.hintMore : T.hintDone;
+        hb.disabled = shown >= c.hints.length;
+      });
+      actions.append(hb);
+      card.append(box);
+    } else if (c.hint) {
       const hb = el('button', 'btn', esc(T.hint));
       hb.type = 'button';
       const hint = el('div', 'hint', rich(c.hint));
