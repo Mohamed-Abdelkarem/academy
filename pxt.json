@@ -39,7 +39,8 @@
         "arcade-shark6.md",
         "arcade-shark-bug6.md",
         "arcade-shark7.md",
-        "arcade-shark-bug7.md"
+        "arcade-shark-bug7.md",
+        "arcade-tilemap-proto1.md"
     ],
     "preferredEditor": "blocksprj"
 }
