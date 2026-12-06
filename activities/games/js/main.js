@@ -130,6 +130,7 @@ function render() {
       actions.append(hb);
       card.append(hint);
     }
+    if (c.after) card.append(el('p', 'after', rich(c.after)));
     app.append(card);
   });
 
