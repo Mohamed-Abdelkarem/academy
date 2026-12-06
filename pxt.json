@@ -33,7 +33,9 @@
         "arcade-shark-bug3.md",
         "arcade-fmt-test1.md",
         "arcade-shark4.md",
-        "arcade-shark-bug4.md"
+        "arcade-shark-bug4.md",
+        "arcade-shark5.md",
+        "arcade-shark-bug5.md"
     ],
     "preferredEditor": "blocksprj"
 }
