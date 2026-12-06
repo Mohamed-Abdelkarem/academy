@@ -54,6 +54,12 @@ Maze levels follow Blockly Games Maze (google/blockly-games, Apache-2.0). Blockl
 `pxt.json` + `s06-prototype.md` at the repo root are a MakeCode project, so Arcade can open our tutorials straight from this repo:
 `https://arcade.makecode.com/#tutorial:https://github.com/Mohamed-Abdelkarem/academy/s06-prototype`
 MakeCode reads the **master** branch, not main. It also caches each tutorial file for a long time (an edit to `s06-prototype` was still not showing hours later): to publish an edit right away while developing, save it under a new file name (e.g. `s06b`), add it to `pxt.json`, and send the new link. The S6 tutorial now lives at `s06b`. After changing a tutorial: `git push origin HEAD:main HEAD:master`. New tutorial files must be added to `files` in `pxt.json`.
+**Tutorial step format (S8 v2, Dec 7, tested live):**
+- Each step: 🎯 why / 🛠️ how (one action per line, ⚠️ trap line before the action) / ✅ check, separated by `---` lines with a blank line around them (renders as a dashed rule).
+- Hints: use ` ```diffblocks ` (previous code, a line of ten dashes, new code) in EVERY code step. `@diffs true` cannot grey the first code step, and a manual diffblocks step breaks the automatic diff of the next one, so do it by hand in all steps (generator: `gen_tut4.py` in the S8 build).
+- Declare sprite variables at the top (`let shark: Sprite = null`) and assign without `let`; a `let x = ...` statement is drawn as "new" in every diff. Declare a variable only from the first step that uses it, or the hint shows a stray `set x to null` block.
+- Negative numbers or `< >` never inside an Arabic line (they flip or the bold stars show): put them on their own English-only line, e.g. `**vx = -50**`.
+
 Writing rules learned from Mohamed's review (Nov 28):
 - Always link with `?lang=en`. In Arabic UI MakeCode draws the hint pictures of blocks broken (RTL text over LTR shapes), and our rule is English block names anyway. Our Arabic stays in the tutorial text.
 - Name a toolbox section by its English name as a coloured snippet (red underline + icon, like the toolbox) + the Arabic meaning, never by colour: `افتح قسم ``||controller:Controller||`` يعني ``||controller:التحكّم||``` — the Arabic meaning gets the same chip (bold, underline, icon), so the kid sees one shape in two languages. The kid learns the term, not "the red one". No extra emoji next to it.
