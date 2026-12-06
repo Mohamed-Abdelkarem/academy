@@ -10,8 +10,8 @@ export const LINKS = {
   moveBug: TUT('arcade-move-bug4'),
   scoreTut: TUT('arcade-score4'),
   scoreBug: TUT('arcade-score-bug4'),
-  sharkTut: TUT('arcade-shark6'),
-  sharkBug: TUT('arcade-shark-bug6'),
+  sharkTut: TUT('arcade-shark7'),
+  sharkBug: TUT('arcade-shark-bug7'),
 };
 
 export const STRINGS = {
@@ -19,14 +19,14 @@ export const STRINGS = {
     pageTitle: 'ورشة الألعاب 🎮', title: 'ورشة الألعاب 🎮', home: '🏠 الأكاديمية',
     done: '✓ خلّصت', notDone: 'خلّصت؟ دوس هنا', hint: '💡 تلميح', hintMore: '💡 تلميح تاني', hintDone: '💡 خلصت التلميحات', challenges: 'التحديات', words: '📖 كلمات اللعبة دي', homeT: '🏠 في البيت',
     firstT: 'أول مرة؟', firstGo: '🐢 ابدأ الدرس ↗', againT: 'فتحت الدرس قبل كده؟', againGo: '📂 كمّل من My Projects ↗',
-    againText: 'افتح MakeCode Arcade ← تحت [[My Projects]] كل ألعابك اسمها «لعبة سُلحفى»: لعبتك هي اللي في صورتها شغل النهارده ← دوس عليها. (ماتفتحش الدرس من الأول تاني: هيعمل نسخة جديدة من أول الدرس، وشغلك هيفضل في My Projects.)',
+    againText: 'افتح MakeCode Arcade ← تحت [[My Projects]] كل ألعابك اسمها «لعبة سُلحفى»: الأحدث فوق، وعلى كل لعبة رقم خطوات: لعبتك هي اللي رقمها رقم خطوات الدرس كله (مش لعبة الغلطة، رقمها صغير) ← دوس عليها. (ماتفتحش الدرس من الأول تاني: هيعمل نسخة جديدة من أول الدرس، وشغلك هيفضل في My Projects.)',
     detective: ['▶️ شغّلناه', '👀 حصل إيه؟', '🎯 كنا عايزين إيه؟'],
   },
   en: {
     pageTitle: 'Game Workshop 🎮', title: 'Game Workshop 🎮', home: '🏠 Academy',
     done: '✓ Done', notDone: 'Done? Tap here', hint: '💡 Hint', hintMore: '💡 Another hint', hintDone: '💡 No more hints', challenges: 'Challenges', words: '📖 Words in this game', homeT: '🏠 At home',
     firstT: 'First time?', firstGo: '🐢 Start the lesson ↗', againT: 'Opened the lesson before?', againGo: '📂 Continue from My Projects ↗',
-    againText: 'Open MakeCode Arcade ← under [[My Projects]] all your games are called «لعبة سُلحفى»: yours is the one whose picture shows today\'s work ← tap it. (Don\'t start the lesson again: it makes a new copy from the start; your work stays in My Projects.)',
+    againText: 'Open MakeCode Arcade ← under [[My Projects]] all your games are called «لعبة سُلحفى»: the newest is on top, and each card shows a step count: yours shows the lesson\'s full step count (not the bug game, whose count is small) ← tap it. (Don\'t start the lesson again: it makes a new copy from the start; your work stays in My Projects.)',
     detective: ['▶️ We ran it', '👀 What happened?', '🎯 What did we want?'],
   },
 };
@@ -148,7 +148,7 @@ export const GAMES = [
   {
     id: 'shark', icon: '🦈', tut: 'sharkTut',
     words: [
-      ['Game loop', 'دورة اللعبة — اللعبة بتعيد نفسها لوحدها طول الوقت. والبلوك on game update every (every يعني كل) بيقولها: كل كام ms اعمل كذا (1000 ms = ثانية)', 'Game loop', 'the game repeats itself all the time; on game update every tells it: every few ms, do this (1000 ms = 1 second)', 'game'],
+      ['Game loop', 'دورة اللعبة — اللعبة بتعيد نفسها لوحدها طول الوقت. والبلوك ⁦on game update every⁩ بيقولها: كل كام ⁦ms⁩ اعمل كذا. ⁦every⁩ يعني كل، و⁦1000 ms⁩ = ثانية', 'Game loop', 'the game repeats itself all the time; on game update every tells it: every few ms, do this (1000 ms = 1 second)', 'game'],
       ['Lives', 'الأرواح — كام مرة تقدر تغلط قبل ما تخسر. لما تخلص: GAME OVER لوحدها (في البلوك اسمها life)', 'Lives', 'how many mistakes you can make before you lose; at 0 the game ends by itself (the block calls it life)', 'info'],
       ['Enemy', 'عدو — نوع شخصية. إحنا اللي بنقول للكمبيوتر يحصل إيه لما يلمس سُلحفى', 'Enemy', 'a kind of sprite; we tell the computer what happens when it touches Sulhafa', 'sprites'],
       ['Event', 'حدث — حاجة بتحصل لما حاجة تانية تحصل (لما قرش يلمسك)', 'Event', 'something that happens when something else happens (a shark touches you)', 'sprites'],
@@ -159,17 +159,17 @@ export const GAMES = [
       challenges: [
         { kind: 'bug', t: '① 🐞 فين الغلطة؟ (كلنا)', p: 'سُلحفى مستني القروش… جه قرش **واحد** بس ومشي، واللعبة بقت مملة! افتح لعبته ولاقي الغلطة وصلّحها.', det: true, link: ['sharkBug', '🐞 افتح لعبة الغلطة ↗'],
           hints: ['فاكر الساعة اللي بتدق؟ القرش لازم ييجي **كل شوية**… أنهي بلوك كبير بيشتغل **مرة واحدة بس** في الأول؟',
-            'البلوكات التلاتة اللي بتعمل القرش ([[set shark to sprite of kind Enemy]] واللي تحته) قاعدين في [[on start]]. محتاجين بلوك كبير **تاني** من <<game:Game>> يعني <<game:اللعبة>> بيشتغل كل شوية.',
-            'امسك **أول** بلوك من التلاتة واسحبه: اللي تحته بيتسحبوا معاه. حطّهم **جوّه** البلوك الكبير الجديد. (لو set life اتسحب معاهم، رجّعه لـ on start.)'],
-          after: 'خلّصت؟ ارجع للعبتك: [[My Projects]] ← لعبتك هي اللي فيها شغلك انت (مش لعبة الغلطة، اللي غالبًا هتبقى أول واحدة).' },
+            'البلوكات التلاتة اللي بتعمل القرش قاعدين في [[on start]]: أولهم [[set shark to sprite of kind Enemy]] واللي تحته. محتاجين بلوك كبير **تاني** من <<game:Game>> يعني <<game:اللعبة>> بيشتغل كل شوية.',
+            'امسك **أول** بلوك من التلاتة واسحبه: اللي تحته بيتسحبوا معاه. حطّهم **جوّه** البلوك الكبير الجديد. لو [[set life to 3]] اتسحب معاهم، رجّعه لـ [[on start]].'],
+          after: 'خلّصت؟ ارجع للعبتك: [[My Projects]] ← لعبتك هي اللي رقمها من 12 (لعبة الغلطة رقمها من 4، وهتبقى أول واحدة).' },
         { kind: 'ch', t: '② غيّر: توقّع الأول 🎚️', p: 'في لعبتك: الرقم **2000** في [[on game update every 2000 ms]] هتخلّيه **1000**. **قبل** ما تغيّره، قول لزميلك: القروش هتبقى أكتر ولا أقل؟ وبعدين جرّب. (وبعدها رجّعه زي ما تحب.)',
-          hint: '1000 ms = ثانية واحدة. يعني قرش كل ثانية بدل كل ثانيتين.' },
+          hint: '⁦1000 ms⁩ = ثانية واحدة. يعني قرش كل ثانية بدل كل ثانيتين.' },
         { kind: 'star', t: '🎨 خلّيها بتاعتك', p: 'اختار فكرة (أو اعمل فكرتك انت). عايز تعرف إزاي؟ افتح 💡.',
           tips: ['📳 الشاشة تتهز لما قرش يلمسك', '🎯 القرش بيطاردك', '🫧 زرار A يمسح كل القروش', '👑 قرش زعيم كبير ييجي كل 10 ثواني (للي عايز يفكّر)'],
           hints: ['📳 من <<scene:Scene>> يعني <<scene:المشهد>> بلوك [[camera shake by 4 pixels for 500 ms]] جوّه [[on sprite overlaps]] بتاع الـ {{Enemy}}.',
             '🎯 من <<sprites:Sprites>> يعني <<sprites:الشخصيات>> بلوك [[set myEnemy follow mySprite]] **تحت** [[set shark velocity]]. غيّر myEnemy لـ shark، ودوس ⊕ وخلّي السرعة **30** (100 سريعة أوي).',
             '🫧 من <<sprites:Sprites>> بلوك [[destroy all sprites of kind Player]] جوّه [[on A button pressed]] **اللي موجود** (بتاع الفقاعات)، واختار Enemy بدل Player.',
-            '👑 بلوك [[on game update every]] **تاني** من <<game:Game>>، وخلّيه 10000. جوّاه قرش زي الأولاني… بس أكبر ([[set mySprite scale to 1]]: غيّر mySprite لـ shark، وخلّي الرقم 2) وأسرع.'] },
+            '👑 بلوك [[on game update every]] **تاني** من <<game:Game>>، وخلّيه 10000. جوّاه قرش زي الأولاني… بس أكبر وأسرع. للحجم: من <<sprites:Sprites>> بلوك [[set mySprite x to 0]] تحت القرش، غيّر mySprite لـ shark، واختار **scale** بدل x، وخلّي الرقم 2.'] },
       ],
       home: [
         '⏱️ **عيش 30 ثانية:** افتح لعبتك من [[My Projects]] (الزرار الأخضر فوق).',
@@ -188,7 +188,7 @@ export const GAMES = [
           hints: ['Remember the ticking clock? A shark must come **again and again**… which big block runs **only once**, at the start?',
             'The three blocks that make the shark ([[set shark to sprite of kind Enemy]] and the two under it) sit in [[on start]]. You need **another** big block from <<game:Game>> that runs again and again.',
             'Grab the **first** of the three and drag it: the ones under it come along. Put them **inside** the new big block. (If set life came too, put it back in on start.)'],
-          after: 'Done? Go back to your game: [[My Projects]] ← yours is the one with your own work (not the bug game, which is probably first).' },
+          after: 'Done? Go back to your game: [[My Projects]] ← yours shows a count out of 12 (the bug game shows out of 4 and will be first).' },
         { kind: 'ch', t: '② Change: predict first 🎚️', p: 'In your game: change **2000** in [[on game update every 2000 ms]] to **1000**. **Before** you change it, tell a friend: more sharks or fewer? Then try it. (Change it back if you like.)',
           hint: '1000 ms = one second: a shark every second instead of every two.' },
         { kind: 'star', t: '🎨 Make it yours', p: 'Pick an idea (or your own). Want to know how? Open 💡.',
@@ -196,7 +196,7 @@ export const GAMES = [
           hints: ['📳 [[camera shake by 4 pixels for 500 ms]] from <<scene:Scene>> inside the {{Enemy}} [[on sprite overlaps]].',
             '🎯 [[set myEnemy follow mySprite]] from <<sprites:Sprites>> **under** [[set shark velocity]]; change myEnemy to shark, press ⊕ and set the speed to **30** (100 is too fast).',
             '🫧 [[destroy all sprites of kind Player]] from <<sprites:Sprites>> inside the **existing** [[on A button pressed]] (the bubbles one); pick Enemy instead of Player.',
-            '👑 A **second** [[on game update every]] from <<game:Game>>, set to 10000, with a shark inside like the first… but bigger ([[set mySprite scale to 1]]: change mySprite to shark and the number to 2) and faster.'] },
+            '👑 A **second** [[on game update every]] from <<game:Game>>, set to 10000, with a shark inside like the first… but bigger and faster. For size: [[set mySprite x to 0]] from <<sprites:Sprites>> under the shark; change mySprite to shark, pick **scale** instead of x, set it to 2.'] },
       ],
       home: [
         '⏱️ **Survive 30 seconds:** open your game from [[My Projects]] (green button above).',
