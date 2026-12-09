@@ -44,7 +44,9 @@
         "arcade-tilemap-proto2.md",
         "arcade-tilemap-proto3.md",
         "arcade-tilemap-proto4.md",
-        "arcade-tilemap-proto5.md"
+        "arcade-tilemap-proto5.md",
+        "arcade-tilemap-bisA.md",
+        "arcade-tilemap-bisB.md"
     ],
     "preferredEditor": "blocksprj"
 }
