@@ -70,7 +70,9 @@
         "arcade-world2.md",
         "arcade-world-bug2.md",
         "arcade-world3.md",
-        "arcade-world-bug3.md"
+        "arcade-world-bug3.md",
+        "arcade-world4.md",
+        "arcade-world-bug4.md"
     ],
     "preferredEditor": "blocksprj"
 }
