@@ -12,8 +12,8 @@ export const LINKS = {
   scoreBug: TUT('arcade-score-bug4'),
   sharkTut: TUT('arcade-shark7'),
   sharkBug: TUT('arcade-shark-bug7'),
-  worldTut: TUT('arcade-world5'),
-  worldBug: TUT('arcade-world-bug5'),
+  worldTut: TUT('arcade-world6'),
+  worldBug: TUT('arcade-world-bug6'),
 };
 
 export const STRINGS = {
@@ -214,17 +214,17 @@ export const GAMES = [
     id: 'world', icon: '🗺️', tut: 'worldTut',
     words: [
       ['Tilemap', 'خريطة البلاطات — الشاشة متقسّمة مربعات، وكل مربع بلاطة (مية، شعاب، كنز)', 'Tilemap', 'the screen split into squares; each square is a tile (water, coral, treasure)', 'scene'],
-      ['Tile', 'بلاطة — مربع واحد في الخريطة. عنوانه رقمين: ⁦col⁩ = رقم العمود (بنعدّ من الشمال ➡️) و⁦row⁩ = رقم الصف (بنعدّ من فوق ⬇️)، والعدّ بيبدأ من 0', 'Tile', 'one square of the map; its address is col (count from the left ➡️) and row (count from the top ⬇️), starting at 0', 'scene'],
+      ['Tile', 'بلاطة — مربع واحد في الخريطة. عنوانه رقمين: ⁦col⁩ = رقم العمود (بنعدّ من الشمال ➡️) و ⁦row⁩ = رقم الصف (بنعدّ من فوق ⬇️)، والعدّ بيبدأ من 0', 'Tile', 'one square of the map; its address is col (count from the left ➡️) and row (count from the top ⬇️), starting at 0', 'scene'],
       ['Wall', 'حيطة — بلاطة محدش يعدّي منها. الشعاب 🪸 في عالمنا حيطة', 'Wall', 'a tile nobody can pass through; the coral 🪸 in our world is a wall', 'scene'],
     ],
     ar: {
       name: 'عالم سُلحفى', title: 'عالم سُلحفى: الخريطة والكنز',
       story: 'لعبة القروش بقت في عالم 🗺️ فيه شعاب مرجانية 🪸 بتحميك وكنز 🧰 مستخبي. وصّل سُلحفى للكنز قبل ما الأرواح تخلص!',
       challenges: [
-        { kind: 'bug', t: '① 🐞 فين الغلطة؟ (كلنا)', p: 'سُلحفى بيقول: أول ما اللعبة بتبدأ وأتحرك خطوة… بتقول **You Win**! مالحقتش ألعب. افتح لعبته ولاقي الغلطة وصلّحها.', det: true, link: ['worldBug', '🐞 افتح لعبة الغلطة ↗'],
-          hints: ['إنت كسبت وإنت واقف فين؟ بص كويس: سُلحفى بيبدأ **فين** بالظبط؟',
-            'البلوك اللي بيقول لسُلحفى يبدأ فين هو [[place mySprite on top of tilemap col 9 row 4]] في [[on start]]. العنوان ده بتاع أنهي مربع في الخريطة؟',
-            'غيّر **col** و **row** لعنوان مربع **مية** 🌊 (افتكر: col من الشمال، و row من فوق، والعدّ من 0). ماتغيّرش أي بلوك تاني.'],
+        { kind: 'bug', t: '① 🐞 فين الغلطة؟ (كلنا)', p: 'سُلحفى بيقول: اللعبة سهلة أوي! المفروض أبدأ في **ركن الأمان** ⭐ فوق على الشمال، بس أنا ببدأ **جنب الكنز**: خطوة واحدة وأكسب. افتح لعبته ولاقي الغلطة وصلّحها.', det: true, link: ['worldBug', '🐞 افتح لعبة الغلطة ↗'],
+          hints: ['سُلحفى بيبدأ فين؟ والمفروض يبدأ فين؟ أنهي حاجة في الكود بتقرر **مكان** البداية؟',
+            'البلوك هو [[place mySprite on top of tilemap col 8 row 4]] في [[on start]]. العنوان ده بتاع أنهي مربع؟ وركن الأمان ⭐ عنوانه كام؟',
+            'غيّر **col** و **row** لعنوان ⭐ (افتكر: col من الشمال، و row من فوق، والعدّ من 0). ماتغيّرش أي بلوك تاني.'],
           after: 'خلّصت؟ ارجع للعبتك: [[My Projects]] ← لعبتك هي اللي مكتوب عليها **8** خطوات (لعبة الغلطة عليها 4).' },
         { kind: 'ch', t: '② أبعد مكان: قول العنوان الأول 📍', p: 'في لعبتك: خلّي سُلحفى يبدأ في **أبعد مكان** عن الكنز 🧰. **قبل** ما تغيّر، قول العنوان (col و row) لزميلك. وبعدين غيّر الرقمين في [[place mySprite on top of tilemap]] وجرّب: ظهر مكان ما قلت؟',
           hints: ['الكنز فين: يمين ولا شمال؟ يبقى أبعد مكان ناحية إيه؟',
@@ -250,10 +250,10 @@ export const GAMES = [
       name: 'Sulhafa\'s world', title: 'Sulhafa\'s world: the map and the treasure',
       story: 'The shark game now lives in a world 🗺️ with coral 🪸 that protects you and a hidden treasure 🧰. Get Sulhafa to the treasure before your lives run out!',
       challenges: [
-        { kind: 'bug', t: '① 🐞 Find the bug (everyone)', p: 'Sulhafa says: as soon as the game starts and I take one step… **You Win**! I didn\'t get to play. Open his game, find the bug and fix it.', det: true, link: ['worldBug', '🐞 Open the bug game ↗'],
-          hints: ['Where were you standing when you won? Look closely: **where** does Sulhafa start?',
-            'The block that says where Sulhafa starts is [[place mySprite on top of tilemap col 9 row 4]] in [[on start]]. Which square of the map is that address?',
-            'Change **col** and **row** to the address of a **water** square 🌊 (col counts from the left, row from the top, starting at 0). Don\'t change any other block.'],
+        { kind: 'bug', t: '① 🐞 Find the bug (everyone)', p: 'Sulhafa says: the game is too easy! I should start in the **safe corner** ⭐ at the top left, but I start **next to the treasure**: one step and I win. Open his game, find the bug and fix it.', det: true, link: ['worldBug', '🐞 Open the bug game ↗'],
+          hints: ['Where does Sulhafa start? Where should he start? What in the code decides the **starting place**?',
+            'The block is [[place mySprite on top of tilemap col 8 row 4]] in [[on start]]. Which square is that address? And what is the address of the safe corner ⭐?',
+            'Change **col** and **row** to the address of ⭐ (col counts from the left, row from the top, starting at 0). Don\'t change any other block.'],
           after: 'Done? Go back to your game: [[My Projects]] ← yours says **8** steps (the bug game says 4).' },
         { kind: 'ch', t: '② Farthest spot: say the address first 📍', p: 'In your game: make Sulhafa start at the **farthest spot** from the treasure 🧰. **Before** you change anything, tell a friend the address (col and row). Then change the two numbers in [[place mySprite on top of tilemap]] and try: did he appear where you said?',
           hints: ['Where is the treasure: right or left? So which side is farthest?',
