@@ -61,7 +61,10 @@
         "arcade-tilemap-bisN.md",
         "arcade-tilemap-bisO.md",
         "arcade-world1.md",
-        "arcade-world-bug1.md"
+        "arcade-world-bug1.md",
+        "arcade-tilemap-bisR.md",
+        "arcade-tilemap-bisP.md",
+        "arcade-tilemap-bisQ.md"
     ],
     "preferredEditor": "blocksprj"
 }
