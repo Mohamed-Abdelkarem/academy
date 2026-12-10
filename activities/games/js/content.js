@@ -281,7 +281,7 @@ export const GAMES = [
   {
     id: 'mygame', icon: '🎮', tut: 'mygameTut',
     words: [
-      ['Prompt', 'الوصف اللي بنكتبه للـ AI. كل ما يكون **أوضح وفيه تفاصيل**، النتيجة تبقى أقرب للي في دماغك', 'Prompt', 'what we write to the AI; the clearer and more detailed, the closer the result is to your idea', 'game'],
+      ['Prompt', 'الوصف اللي بنكتبه للـ AI. كل ما يكون أوضح وفيه تفاصيل، النتيجة تبقى أقرب للي في دماغك', 'Prompt', 'what we write to the AI; the clearer and more detailed, the closer the result is to your idea', 'game'],
       ['Pixel art', 'رسم بالمربعات: كل مربع لون واحد', 'Pixel art', 'drawing with squares; each square is one colour', 'sprites'],
       ['Test', 'تجربة: حد تاني يلعب لعبتك وإنت بتتفرج من غير ما تساعده، عشان تعرف هي صعبة ولا سهلة', 'Test', 'someone else plays your game while you watch without helping, so you learn if it is too hard or too easy', 'game'],
     ],
