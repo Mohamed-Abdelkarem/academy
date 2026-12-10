@@ -59,9 +59,9 @@ function render() {
   // start once, then continue from My Projects (re-opening the lesson link makes a new empty game)
   const start = el('section', 'start');
   const first = el('div', 'card start-box');
-  first.append(el('h3', '', esc(T.firstT)), out(LINKS[game.tut], 'btn btn-accent', T.firstGo));
+  first.append(el('h3', '', esc(S.firstT || T.firstT)), out(LINKS[game.tut], 'btn btn-accent', S.firstGo || T.firstGo));
   const again = el('div', 'card start-box');
-  again.append(el('h3', '', esc(T.againT)), out(LINKS.home, 'btn btn-primary', T.againGo), el('p', 'muted small', rich(T.againText)));
+  again.append(el('h3', '', esc(T.againT)), out(LINKS.home, 'btn btn-primary', T.againGo), el('p', 'muted small', rich(S.againText || T.againText)));
   start.append(first, again);
   app.append(start);
 
