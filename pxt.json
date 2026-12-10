@@ -81,7 +81,8 @@
         "arcade-mygame-bug1.md",
         "arcade-mygame2.md",
         "arcade-mygame-bug2.md",
-        "arcade-hard-bug1.md"
+        "arcade-hard-bug1.md",
+        "arcade-boss-bug1.md"
     ],
     "preferredEditor": "blocksprj"
 }
