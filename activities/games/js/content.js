@@ -10,14 +10,14 @@ export const LINKS = {
   moveBug: TUT('arcade-move-bug4'),
   scoreTut: TUT('arcade-score4'),
   scoreBug: TUT('arcade-score-bug4'),
-  sharkTut: TUT('arcade-shark8'),
-  sharkBug: TUT('arcade-shark-bug8'),
-  worldTut: TUT('arcade-world7'),
-  worldBug: TUT('arcade-world-bug7'),
-  mygameTut: TUT('arcade-mygame4'),
-  mygameBug: TUT('arcade-mygame-bug4'),
-  hardBug: TUT('arcade-hard-bug2'),
-  bossBug: TUT('arcade-boss-bug2'),
+  sharkTut: TUT('arcade-shark9'),
+  sharkBug: TUT('arcade-shark-bug9'),
+  worldTut: TUT('arcade-world8'),
+  worldBug: TUT('arcade-world-bug8'),
+  mygameTut: TUT('arcade-mygame5'),
+  mygameBug: TUT('arcade-mygame-bug5'),
+  hardBug: TUT('arcade-hard-bug3'),
+  bossBug: TUT('arcade-boss-bug3'),
 };
 
 export const STRINGS = {
