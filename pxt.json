@@ -102,7 +102,9 @@
         "arcade-hard-bug3.md",
         "arcade-boss-bug3.md",
         "arcade-world9.md",
-        "arcade-world-bug9.md"
+        "arcade-world-bug9.md",
+        "arcade-world10.md",
+        "arcade-world-bug10.md"
     ],
     "preferredEditor": "blocksprj"
 }
