@@ -112,12 +112,16 @@ function render() {
       box.hidden = true;
       let shown = 0;
       hb.addEventListener('click', () => {
-        if (shown >= c.hints.length) return;
+        // after the last hint the same button hides / shows them again (Mohamed, Dec 11)
+        if (shown >= c.hints.length) {
+          box.hidden = !box.hidden;
+          hb.textContent = box.hidden ? T.hintShow : T.hintHide;
+          return;
+        }
         box.append(el('p', '', `💡${shown + 1} ` + rich(c.hints[shown])));
         shown += 1;
         box.hidden = false;
-        hb.textContent = shown < c.hints.length ? T.hintMore : T.hintDone;
-        hb.disabled = shown >= c.hints.length;
+        hb.textContent = shown < c.hints.length ? T.hintMore : T.hintHide;
       });
       actions.append(hb);
       card.append(box);
