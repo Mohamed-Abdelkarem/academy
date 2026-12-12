@@ -110,7 +110,11 @@
         "arcade-world12.md",
         "arcade-world-bug12.md",
         "arcade-world13.md",
-        "arcade-world-bug13.md"
+        "arcade-world-bug13.md",
+        "arcade-mygame6.md",
+        "arcade-mygame-bug6.md",
+        "arcade-hard-bug4.md",
+        "arcade-boss-bug4.md"
     ],
     "preferredEditor": "blocksprj"
 }

@@ -14,10 +14,10 @@ export const LINKS = {
   sharkBug: TUT('arcade-shark-bug9'),
   worldTut: TUT('arcade-world13'),
   worldBug: TUT('arcade-world-bug13'),
-  mygameTut: TUT('arcade-mygame5'),
-  mygameBug: TUT('arcade-mygame-bug5'),
-  hardBug: TUT('arcade-hard-bug3'),
-  bossBug: TUT('arcade-boss-bug3'),
+  mygameTut: TUT('arcade-mygame6'),
+  mygameBug: TUT('arcade-mygame-bug6'),
+  hardBug: TUT('arcade-hard-bug4'),
+  bossBug: TUT('arcade-boss-bug4'),
 };
 
 export const STRINGS = {
