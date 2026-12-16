@@ -114,7 +114,9 @@
         "arcade-mygame6.md",
         "arcade-mygame-bug6.md",
         "arcade-hard-bug4.md",
-        "arcade-boss-bug4.md"
+        "arcade-boss-bug4.md",
+        "arcade-world14.md",
+        "arcade-world-bug14.md"
     ],
     "preferredEditor": "blocksprj"
 }
