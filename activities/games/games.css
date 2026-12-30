@@ -65,3 +65,4 @@
 .sec-math { --sec: #a55eea; }
 .tips { margin: 0; padding-inline-start: 22px; display: flex; flex-direction: column; gap: 4px; }
 .btn-danger { background: var(--red); color: #fff; }
+.tip-btn { border: 0; background: #fffbe6; border-radius: 999px; min-width: 36px; min-height: 36px; font-size: 18px; cursor: pointer; }

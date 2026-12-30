@@ -82,9 +82,25 @@ function render() {
     const top = el('div', 'ch-top');
     top.append(el('h3', '', rich(c.t)));
     card.append(top, el('p', '', rich(c.p)));
+    const tipHints = c.tips && c.hints?.length === c.tips.length;
     if (c.tips) {
       const ol = el('ol', 'tips');
-      c.tips.forEach((t) => ol.append(el('li', '', rich(t))));
+      c.tips.forEach((t, k) => {
+        const li = el('li', '', rich(t));
+        if (tipHints) {
+          // ideas are independent, so each one has its own 💡 (no clicking through the others)
+          const tb = el('button', 'tip-btn', '💡');
+          tb.type = 'button';
+          tb.title = T.hint;
+          tb.setAttribute('aria-label', T.hint);
+          tb.setAttribute('aria-expanded', 'false');
+          const h = el('div', 'hint', rich(c.hints[k]));
+          h.hidden = true;
+          tb.addEventListener('click', () => { h.hidden = !h.hidden; tb.setAttribute('aria-expanded', String(!h.hidden)); });
+          li.append(' ', tb, h);
+        }
+        ol.append(li);
+      });
       card.append(ol);
     }
     if (c.det) {
@@ -104,7 +120,7 @@ function render() {
     });
     actions.append(b);
     card.append(actions);
-    if (c.hints) {
+    if (c.hints && !tipHints) {
       // graded hints: each click shows the next one (idea first, never the answer)
       const hb = el('button', 'btn', esc(T.hint));
       hb.type = 'button';
