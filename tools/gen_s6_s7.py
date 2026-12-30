@@ -6,6 +6,20 @@ C, S, V, M, I, G = [f'``||{k}:{e}||`` يعني ``||{k}:{a}||``' for k, e, a in (
     ('controller', 'Controller', 'التحكّم'), ('sprites', 'Sprites', 'الشخصيات'), ('variables', 'Variables', 'المتغيّرات'),
     ('math', 'Math', 'الحساب'), ('info', 'Info', 'المعلومات'), ('game', 'Game', 'اللعبة'))]
 
+ASK = {'arcade-move6': '''controller.moveSprite(mySprite)
+mySprite.setStayInScreen(true)
+controller.A.onEvent(ControllerButtonEvent.Pressed, function () {
+    mySprite.startEffect(effects.bubbles, 500)
+})
+''', 'arcade-score6': '''strawberry = sprites.create(sprites.food.smallStrawberry, SpriteKind.Food)
+sprites.onOverlap(SpriteKind.Player, SpriteKind.Food, function (sprite, otherSprite) {
+    info.changeScoreBy(1)
+})
+info.onScore(5, function () {
+    game.gameOver(true)
+})
+'''}
+
 def step(title, goal, do, check, dialog=False):
     out = [f'## {r(title)}' + (' @showdialog' if dialog else '')]
     out += [r(x) for x in ([('🎯 ' + goal[0])] + goal[1:] if not dialog else goal)]
@@ -28,11 +42,15 @@ def build(old, new, title, steps):
             prev = m[1]
         body.append(s)
     text = f'# {r(title)}\n\n### @explicitHints true\n\n' + '\n\n'.join(body) + '\n\n' + tail.rstrip() + '\n'
+    # MakeCode fills the toolbox from the ghost block, not from diffblocks: every block a step asks for goes there
+    if 'diffblocks' in text:
+        text = text.replace('```ghost\nlet mySprite: Sprite = null\n', '```ghost\nlet mySprite: Sprite = null\n' + ASK[new]).replace('```ghost\nlet strawberry: Sprite = null\nlet mySprite: Sprite = null\nlet jelly: Sprite = null\n', '```ghost\nlet strawberry: Sprite = null\nlet mySprite: Sprite = null\nlet jelly: Sprite = null\n' + ASK[new])
+        assert ASK[new] in text
     assert text.count('```') % 2 == 0
     (ROOT / f'{new}.md').write_text(text, encoding='utf8')
     print(new, len(steps), 'steps,', text.count('```diffblocks'), 'code hints')
 
-build('arcade-move4', 'arcade-move5', 'سُلحفى بيتحرك', [
+build('arcade-move4', 'arcade-move6', 'سُلحفى بيتحرك', [
  ('أهلًا يا مبرمج!', ['أنا سُلحفى 🐢 وأنا واقف في البحر ومش بتحرك 😴', 'النهارده **إنت** اللي هتحرّكني… وهتعمل أول لعبة ليك!'], [], [], True),
  ('حرّكني 🎮', ['عايزين سُلحفى يمشي لما ندوس على الأسهم'],
   [f'افتح قسم {C}', 'اسحب البلوك **move mySprite with buttons**', '⚠️ حطّه **تحت** آخر بلوك جوّه **on start**'], ['البلوك لزق في اللي فوقه؟']),
@@ -52,7 +70,7 @@ build('arcade-move4', 'arcade-move5', 'سُلحفى بيتحرك', [
   ['✨ غيّر **bubbles** لمؤثر تاني من السهم ▾', '🐢 دوس على صورة سُلحفى وغيّر لونه', '⚡ دوس على **+** في بلوك الحركة وغيّر السرعة (جرّب 200)'], ['شغّل اللعبة: لمستك باينة؟']),
  ('مبروك! 🎉', ['سُلحفى بيتحرك بأوامرك، وبيطلّع فقاعات لما تدوس المسطرة 🫧', 'إنت عملت أول لعبة ليك! 🐢🎮'], [], [], True)])
 
-build('arcade-score4', 'arcade-score5', 'سُلحفى بيعدّ', [
+build('arcade-score4', 'arcade-score6', 'سُلحفى بيعدّ', [
  ('سُلحفى جعان! 🍓', ['لعبتك من الحصة اللي فاتت جاهزة 🐢', 'النهارده هنحط فراولة في البحر… وكل ما سُلحفى ياكل واحدة، **الكمبيوتر هو اللي يعدّ** 🔢'], [], [], True),
  ('صندوق للفراولة 📦', ['الفراولة محتاجة **اسم** عشان نقولها تروح فين', 'هنعمل صندوق اسمه **strawberry** ونحطها فيه'],
   [f'افتح قسم {V}', 'دوس **Make a Variable**', 'اكتب **strawberry**', '⚠️ بالحروف الإنجليزي: لو الكيبورد عربي، دوس **Alt + Shift**', 'دوس **OK**'], ['فيه بلوكات مكتوب عليها **strawberry**؟']),
@@ -79,13 +97,13 @@ build('arcade-score4', 'arcade-score5', 'سُلحفى بيعدّ', [
  ('برافو! 🎉', ['لعبتك بقت بتعدّ النقط لوحدها 🔢', 'الكمبيوتر بيعدّ صح عشان **إنت** كتبتله القاعدة: لما يلمس ← زوّد 1 🐢'], [], [], True)])
 
 FIND = 'محتاج مساعدة؟ افتح 💡 على صفحة الورشة'
-build('arcade-move-bug4', 'arcade-move-bug5', '🐞 فين الغلطة؟', [
+build('arcade-move-bug4', 'arcade-move-bug6', '🐞 فين الغلطة؟', [
  ('سُلحفى محتاج محقق 🔍', ['سُلحفى بيقول: بدوس المسطرة (A)… ومفيش فقاعات! 😢', 'إنت المحقق 🕵️ لاقي الغلطة وصلّحها'], [], [], True),
  ('حقّق 🔍', ['عايزين الفقاعات تطلع لما ندوس المسطرة (A)'],
   ['▶️ دوس على شاشة اللعبة، وبعدين دوس المسطرة', '👀 حصل إيه؟', '🔍 بص في البلوكات: فين الغلطة؟', FIND], []),
  ('اتأكد', ['الغلطة اتصلّحت فعلًا؟'], ['دوس المسطرة تاني'], ['الفقاعات طلعت؟ 🫧']),
  ('برافو يا محقق! 🕵️', ['لاقيت الـ **Bug** وصلّحته 🐞✅', 'قول لزميلك: الغلطة كانت فين؟'], [], [], True)])
-build('arcade-score-bug4', 'arcade-score-bug5', '🐞 النقط واقفة!', [
+build('arcade-score-bug4', 'arcade-score-bug6', '🐞 النقط واقفة!', [
  ('سُلحفى محتاج محقق 🔍', ['سُلحفى بيقول: باكل فراولة ورا فراولة… والنقط واقفة! ومش بكسب أبدًا 😢', 'إنت المحقق 🕵️ لاقي الغلطة وصلّحها'], [], [], True),
  ('حقّق 🔍', ['عايزين النقط تزيد مع كل فراولة لحد 5'],
   ['▶️ شغّل وكُل كذا فراولة', '👀 النقط بتعمل إيه؟', '🔍 بص في البلوكات: فين الغلطة؟', FIND], []),
